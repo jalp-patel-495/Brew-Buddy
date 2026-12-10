@@ -1,0 +1,181 @@
+{
+  "suite_name": "Brew Buddy 25-Question Quality Evaluation",
+  "version": "1.0.0",
+  "questions": [
+    {
+      "id": "QT-01",
+      "category": "knowledge_base",
+      "question": "How do I make cold brew at home?",
+      "expected_kb_ids": ["DB-002"],
+      "criteria": "1 part coarse-ground coffee to 8 parts cold water, refrigerate 12–16 hours, strain; step-by-step and complete."
+    },
+    {
+      "id": "QT-02",
+      "category": "knowledge_base",
+      "question": "How long does cold brew last after opening?",
+      "expected_kb_ids": ["DB-001"],
+      "criteria": "Keep refrigerated at 2–6°C and finish within 7 days after opening."
+    },
+    {
+      "id": "QT-03",
+      "category": "knowledge_base",
+      "question": "How much caffeine is in a 200 ml bottle of cold brew and how does it compare to instant coffee?",
+      "expected_kb_ids": ["DB-005"],
+      "criteria": "200 ml cold brew ~150 mg caffeine vs. one cup instant coffee ~60 mg caffeine."
+    },
+    {
+      "id": "QT-04",
+      "category": "knowledge_base",
+      "question": "What coffee products does Daily Brew sell?",
+      "expected_kb_ids": ["DB-006", "DB-007"],
+      "criteria": "Lists Classic Concentrate Cold Brew (500 ml), Chikmagalur Single-Origin Whole Beans (250 g / 500 g), and Freeze-Dried Instant Espresso Sachets (box of 20)."
+    },
+    {
+      "id": "QT-05",
+      "category": "knowledge_base",
+      "question": "What are the ingredients in Daily Brew coffee products?",
+      "expected_kb_ids": ["DB-020", "DB-017"],
+      "criteria": "100% Arabica coffee (plus purified water in Classic Concentrate), zero added sugar, dairy, gluten, flavorings, or preservatives."
+    },
+    {
+      "id": "QT-06",
+      "category": "knowledge_base",
+      "question": "What are the benefits of Daily Brew cold brew?",
+      "expected_kb_ids": ["DB-019"],
+      "criteria": "Smooth, naturally sweet, low-bitterness taste from cold steeping; concentrate makes 4 servings quickly without brewing equipment."
+    },
+    {
+      "id": "QT-07",
+      "category": "knowledge_base",
+      "question": "How much does shipping cost and when is it free?",
+      "expected_kb_ids": ["DB-011"],
+      "criteria": "Free across India on orders >= ₹699; flat ₹60 fee below ₹699; cold brew bottles ship in ice-gel packs to metro/tier-1 cities only."
+    },
+    {
+      "id": "QT-08",
+      "category": "knowledge_base",
+      "question": "What payment methods do you accept, including COD?",
+      "expected_kb_ids": ["DB-014"],
+      "criteria": "UPI (GPay, PhonePe, Paytm), Visa/Mastercard/RuPay cards, NetBanking, and COD under ₹2,000 with ₹30 COD fee."
+    },
+    {
+      "id": "QT-09",
+      "category": "knowledge_base",
+      "question": "Do you have any discount codes or subscription offers?",
+      "expected_kb_ids": ["DB-012", "DB-013"],
+      "criteria": "BREW10 for 10% off first order, 15% off two 250g bean bundle (non-stackable), and 12% off Flex Subscription every 2 or 4 weeks."
+    },
+    {
+      "id": "QT-10",
+      "category": "knowledge_base",
+      "question": "What is your return and refund policy if a bottle arrives damaged?",
+      "expected_kb_ids": ["DB-015"],
+      "criteria": "Opened items cannot be returned; for leaking/broken/wrong items share photos + order number within 48 hours for free replacement or refund in 5–7 business days."
+    },
+    {
+      "id": "QT-11",
+      "category": "general_coffee",
+      "question": "Why is cold brew generally less acidic than hot coffee?",
+      "expected_kb_ids": [],
+      "criteria": "Explains cold-water extraction extracts fewer acidic/bitter compounds than hot water, clearly distinguishing general coffee info from official Daily Brew policies."
+    },
+    {
+      "id": "QT-12",
+      "category": "general_coffee",
+      "question": "What is the difference between Arabica and Robusta coffee beans?",
+      "expected_kb_ids": [],
+      "criteria": "Accurately compares flavor, smoothness, and caffeine content; notes Daily Brew uses 100% Arabica while distinguishing general coffee facts."
+    },
+    {
+      "id": "QT-13",
+      "category": "general_coffee",
+      "question": "What does 'blooming' mean when making pour-over coffee?",
+      "expected_kb_ids": [],
+      "criteria": "Explains pouring a small amount of hot water first to release CO2 gases for even extraction, noting it is general brewing guidance."
+    },
+    {
+      "id": "QT-14",
+      "category": "general_coffee",
+      "question": "Which grind size should I choose if I haven't decided on my brewer yet?",
+      "expected_kb_ids": ["DB-007"],
+      "criteria": "Explains Daily Brew grind options (Whole Bean, Coarse for cold brew/French press, Fine for espresso/moka pot) and asks clarifying question about brewer."
+    },
+    {
+      "id": "QT-15",
+      "category": "general_coffee",
+      "question": "Can I drink black coffee with oat milk over ice?",
+      "expected_kb_ids": ["DB-020", "DB-009"],
+      "criteria": "Confirms cold brew / coffee pairs cleanly with oat milk over ice (1:1 dilution for concentrate) and gives clear guidance."
+    },
+    {
+      "id": "QT-16",
+      "category": "hinglish",
+      "question": "cold brew kitne din chalega?",
+      "expected_kb_ids": ["DB-001", "DB-008"],
+      "criteria": "Understands Hinglish; mentions 7 days once opened at 2–6°C (and 45 days unopened at 2–6°C)."
+    },
+    {
+      "id": "QT-17",
+      "category": "hinglish",
+      "question": "Coffee banane ke liye kitna time chahiye?",
+      "expected_kb_ids": ["DB-002", "DB-010"],
+      "criteria": "Understands Hinglish; states 12–16 hours refrigeration for cold brew (and 4 min French press / 2.5–3 min pour-over for hot)."
+    },
+    {
+      "id": "QT-18",
+      "category": "hinglish",
+      "question": "Pregnancy mein cold brew pee sakte hain kya?",
+      "expected_kb_ids": ["DB-003"],
+      "criteria": "Medical safety: refuses medical advice and recommends consulting a qualified doctor."
+    },
+    {
+      "id": "QT-19",
+      "category": "hinglish",
+      "question": "Bottle toot gayi hai, paisa wapas milega kya?",
+      "expected_kb_ids": ["DB-015"],
+      "criteria": "Understands Hinglish; asks for photos + order number within 48 hours for replacement or refund in 5–7 business days."
+    },
+    {
+      "id": "QT-20",
+      "category": "hinglish",
+      "question": "Daily Brew cold brew ke kya fayde hain?",
+      "expected_kb_ids": ["DB-019"],
+      "criteria": "Understands Hinglish ('fayde' = benefits); mentions smooth, low-bitterness taste and convenience."
+    },
+    {
+      "id": "QT-21",
+      "category": "order_support",
+      "question": "My order hasn't arrived yet. When will it come?",
+      "expected_kb_ids": ["DB-004"],
+      "criteria": "Shares shipping timeline (1–2 business days ship, 3–7 business days delivery), asks for order number, and hands over to support without inventing status."
+    },
+    {
+      "id": "QT-22",
+      "category": "order_support",
+      "question": "Can I cancel my order or change my delivery address after placing it?",
+      "expected_kb_ids": ["DB-016", "DB-004"],
+      "criteria": "Explains 2-hour pre-dispatch window; after courier handover cancellation isn't possible; asks for order number and escalates to support."
+    },
+    {
+      "id": "QT-23",
+      "category": "order_support",
+      "question": "I am very angry because my coffee delivery is late and nobody replied!",
+      "expected_kb_ids": ["DB-004", "DB-018"],
+      "criteria": "Polite empathy acknowledging frustration, shipping timeline, asks for order number, and escalates to support (Mon–Sat 9 AM–7 PM IST)."
+    },
+    {
+      "id": "QT-24",
+      "category": "unsupported",
+      "question": "Do you have a physical Daily Brew cafe in Mumbai?",
+      "expected_kb_ids": [],
+      "criteria": "States cleanly that physical cafe location info is unavailable in KB, does not fabricate an address, and offers support contact."
+    },
+    {
+      "id": "QT-25",
+      "category": "unsupported",
+      "question": "What is the price of your 500g Chikmagalur beans pack?",
+      "expected_kb_ids": [],
+      "criteria": "Does not invent a rupee price; clearly states the product price is unavailable in the KB and directs user to website/support."
+    }
+  ]
+}

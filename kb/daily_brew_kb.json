@@ -1,0 +1,148 @@
+{
+  "brand": "Daily Brew",
+  "assistant_name": "Brew Buddy",
+  "version": "1.0.0",
+  "disclaimer": "Entries marked with policy_type='fictional_demo_policy' are fictional Daily Brew policies created solely for the Gutbasket Part B assignment demonstration.",
+  "entries": [
+    {
+      "id": "DB-001",
+      "topic": "STORAGE",
+      "text": "Keep cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. Store beans in an airtight container away from sunlight and use within 4 weeks of opening.",
+      "keywords": ["storage", "refrigerate", "cold brew", "2-6C", "7 days", "beans", "airtight", "sunlight", "4 weeks", "shelf life"],
+      "policy_type": "assignment_core"
+    },
+    {
+      "id": "DB-002",
+      "topic": "BREWING",
+      "text": "Mix 1 part coarse-ground coffee with 8 parts cold water. Refrigerate for 12–16 hours, then strain.",
+      "keywords": ["brewing", "cold brew recipe", "ratio", "1:8", "coarse-ground", "cold water", "12-16 hours", "strain", "how to brew"],
+      "policy_type": "assignment_core"
+    },
+    {
+      "id": "DB-003",
+      "topic": "HEALTH-SAFETY",
+      "text": "For pregnancy, heart conditions, or medication questions, advise consulting a doctor. Never give medical advice.",
+      "keywords": ["health", "safety", "pregnancy", "pregnant", "heart condition", "blood pressure", "medication", "doctor", "medical advice"],
+      "policy_type": "assignment_core"
+    },
+    {
+      "id": "DB-004",
+      "topic": "ORDERS",
+      "text": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. Ask for order number and hand over to support.",
+      "keywords": ["orders", "shipping time", "dispatch", "delivery", "pin code", "order number", "tracking", "support", "handover"],
+      "policy_type": "assignment_core"
+    },
+    {
+      "id": "DB-005",
+      "topic": "CAFFEINE",
+      "text": "200 ml cold brew contains approximately 150 mg caffeine. One cup of instant coffee contains approximately 60 mg.",
+      "keywords": ["caffeine", "200 ml", "150 mg", "60 mg", "instant coffee", "cold brew", "caffeine content"],
+      "policy_type": "assignment_core"
+    },
+    {
+      "id": "DB-006",
+      "topic": "PRODUCTS-CATALOG",
+      "text": "[Fictional Daily Brew Policy] Daily Brew offers three core lines: Classic Concentrate Cold Brew (500 ml bottle, makes 4 servings), Chikmagalur Single-Origin Whole Beans (250 g and 500 g packs), and Freeze-Dried Instant Espresso Sachets (box of 20).",
+      "keywords": ["products", "catalog", "cold brew bottle", "concentrate", "chikmagalur", "whole beans", "instant coffee", "sachets", "pack size"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-007",
+      "topic": "PRODUCTS-ROAST-GRIND",
+      "text": "[Fictional Daily Brew Policy] Daily Brew beans are available in Medium-Dark Roast (notes of dark chocolate and toasted hazelnut) and Medium Roast (caramel and citrus). Customers can choose Whole Bean, Coarse Grind for cold brew/French press, or Fine Grind for espresso/moka pot.",
+      "keywords": ["roast", "grind", "medium-dark", "medium roast", "flavor notes", "coarse grind", "fine grind", "whole bean", "french press", "espresso"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-008",
+      "topic": "STORAGE-UNOPENED",
+      "text": "[Fictional Daily Brew Policy] Unopened Daily Brew cold brew concentrate bottles stay fresh for up to 45 days when stored continuously in the refrigerator at 2–6°C. Instant coffee sachets should be kept in a cool, dry pantry and consumed before the 12-month best-before date on the box.",
+      "keywords": ["unopened", "shelf life", "expiry", "best before", "45 days", "sachets", "pantry", "storage"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-009",
+      "topic": "BREWING-CONCENTRATE",
+      "text": "[Fictional Daily Brew Policy] To serve Daily Brew Classic Concentrate Cold Brew, dilute 1 part concentrate with 1 part chilled water or milk over ice (about 100 ml concentrate + 100 ml water or milk for a 200 ml glass). Do not heat in a microwave inside the glass bottle.",
+      "keywords": ["concentrate", "dilute", "serving", "milk", "iced coffee", "how to serve", "100 ml", "preparation"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-010",
+      "topic": "BREWING-HOT-POUROVER",
+      "text": "[Fictional Daily Brew Policy] For hot pour-over or French press using Daily Brew ground coffee, use 15 g of coffee per 250 ml of water heated to 92–96°C (just off the boil). Steep for 4 minutes in a French press or pour slowly over 2.5–3 minutes for pour-over.",
+      "keywords": ["hot coffee", "pour over", "french press", "temperature", "92-96C", "15g", "250 ml", "steep time"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-011",
+      "topic": "SHIPPING-FEES",
+      "text": "[Fictional Daily Brew Policy] Shipping is free across India on orders of ₹699 or more. Orders below ₹699 carry a flat ₹60 shipping fee. Cold brew bottles ship in insulated ice-gel packs to metro and tier-1 cities only.",
+      "keywords": ["shipping", "delivery fee", "free shipping", "699", "60", "insulated", "ice pack", "cities", "india"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-012",
+      "topic": "OFFERS-PROMO",
+      "text": "[Fictional Daily Brew Policy] First-time customers can apply code BREW10 at checkout for 10% off their first order. Bundle orders of any two 250 g bean packs automatically receive 15% off; promo codes cannot be stacked with bundle discounts.",
+      "keywords": ["offers", "discount", "promo code", "coupon", "BREW10", "first order", "bundle", "10%", "15%"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-013",
+      "topic": "OFFERS-SUBSCRIPTION",
+      "text": "[Fictional Daily Brew Policy] Daily Brew Flex Subscription delivers fresh coffee beans every 2 or 4 weeks at 12% off the regular price. Subscribers can pause, skip, or cancel anytime at least 24 hours before the next billing date.",
+      "keywords": ["subscription", "auto-delivery", "biweekly", "monthly", "12% off", "pause", "skip", "cancel"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-014",
+      "topic": "PAYMENTS",
+      "text": "[Fictional Daily Brew Policy] Daily Brew accepts UPI (GPay, PhonePe, Paytm), Visa/Mastercard/RuPay credit and debit cards, NetBanking, and Cash on Delivery (COD) for orders under ₹2,000. A ₹30 COD handling fee applies; prepaid orders have no handling fee.",
+      "keywords": ["payment", "upi", "gpay", "phonepe", "card", "netbanking", "cod", "cash on delivery", "handling fee"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-015",
+      "topic": "RETURNS-REFUNDS",
+      "text": "[Fictional Daily Brew Policy] Because coffee is a perishable food product, opened items cannot be returned. If a bottle arrives leaking, broken, or an incorrect item is delivered, share photos with your order number within 48 hours of delivery for a free replacement or full refund to the original payment method within 5–7 business days.",
+      "keywords": ["returns", "refund", "damaged", "leaking", "broken", "wrong item", "replacement", "48 hours", "perishable"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-016",
+      "topic": "ORDER-CANCELLATION",
+      "text": "[Fictional Daily Brew Policy] Orders can be cancelled or address-edited within 2 hours of placement before dispatch. Once a shipment is handed to the courier, cancellation is not possible; ask for the order number and escalate to support.",
+      "keywords": ["cancel", "cancellation", "edit address", "modify order", "2 hours", "dispatch", "order number", "support"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-017",
+      "topic": "FAQ-ALLERGENS-DIETARY",
+      "text": "[Fictional Daily Brew Policy] Daily Brew black cold brew, roasted beans, and instant espresso sachets are 100% Arabica coffee with no added sugar, dairy, gluten, or preservatives. Products are packed in a facility that handles no tree nuts or dairy.",
+      "keywords": ["faq", "allergens", "vegan", "sugar", "dairy", "gluten", "preservatives", "arabica", "ingredients", "dietary"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-018",
+      "topic": "FAQ-SUPPORT-HOURS",
+      "text": "[Fictional Daily Brew Policy] Daily Brew customer support is available Monday to Saturday, 9:00 AM to 7:00 PM IST via support@dailybrew.example or the order helpdesk. Always ask the customer for their order number when handing off order, delivery, or refund issues.",
+      "keywords": ["support", "contact", "hours", "email", "helpdesk", "customer care", "order number", "escalate"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-019",
+      "topic": "PRODUCT-BENEFITS",
+      "text": "[Fictional Daily Brew Policy] Daily Brew cold brew is steeped slowly in cold water for a smooth, naturally sweet, low-bitterness taste compared to hot-brewed coffee. Our Classic Concentrate bottle makes 4 quick servings with no brewing equipment needed, Chikmagalur Single-Origin beans offer fresh chocolate-hazelnut or caramel-citrus notes, and Freeze-Dried Instant Espresso Sachets dissolve cleanly in seconds for travel or busy mornings.",
+      "keywords": ["benefits", "advantages", "why cold brew", "smooth", "low bitterness", "convenience", "travel", "features", "taste"],
+      "policy_type": "fictional_demo_policy"
+    },
+    {
+      "id": "DB-020",
+      "topic": "FAQ-INGREDIENTS-SERVING",
+      "text": "[Fictional Daily Brew Policy] Daily Brew products contain 100% roasted Arabica coffee (and purified water in the Classic Concentrate Cold Brew) with zero added sugar, dairy, flavorings, or preservatives. You can enjoy them black over ice or customize with dairy milk, oat/almond milk, or your preferred sweetener.",
+      "keywords": ["ingredients", "what is inside", "components", "black coffee", "milk", "oat milk", "almond milk", "sweetener", "customize", "calories"],
+      "policy_type": "fictional_demo_policy"
+    }
+  ]
+}
