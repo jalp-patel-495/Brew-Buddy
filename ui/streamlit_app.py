@@ -32,11 +32,11 @@ from app.history import ChatHistoryStore, DEFAULT_DB_PATH
 from app.kb_loader import KnowledgeBaseError, get_kb_entries
 from app.llm import LLMAPIError
 
-WELCOME_SUGGESTIONS: tuple[tuple[str, str, str], ...] = (
-    ("☕", "How do I make cold brew at home?", "Step-by-step recipe & ratio"),
-    ("🫘", "How should I store coffee beans?", "Freshness, containers & shelf life"),
-    ("⚡", "How much caffeine is in cold brew?", "Compare cold brew vs. instant"),
-    ("📦", "Help me with my coffee order.", "Shipping times & order support"),
+WELCOME_SUGGESTIONS: tuple[tuple[str, str], ...] = (
+    ("☕", "How do I make cold brew at home?"),
+    ("🫘", "How should I store coffee beans?"),
+    ("⚡", "How much caffeine is in cold brew?"),
+    ("📦", "Help me with my coffee order."),
 )
 
 _DAILY_BREW_LOGO_SVG = (
@@ -1628,13 +1628,12 @@ def _render_welcome_screen(id_to_topic: dict[str, str], store: ChatHistoryStore)
 
     with st.container(key="welcome_suggestions_grid"):
         c1, c2 = st.columns(2, gap="medium")
-        for idx, (icon, question, subtitle) in enumerate(WELCOME_SUGGESTIONS):
+        for idx, (icon, question) in enumerate(WELCOME_SUGGESTIONS):
             col = c1 if idx % 2 == 0 else c2
             with col:
                 if st.button(
                     f"{icon}  {question}",
                     key=f"welcome_sug_{idx}",
-                    help=subtitle,
                     use_container_width=True,
                 ):
                     _submit_question(question, id_to_topic, store)
