@@ -84,7 +84,6 @@ gutbasket-part-b/
 ├── kb/
 │   └── daily_brew_kb.json  # 18 Daily Brew KB entries (5 core + 13 demo policies)
 ├── eval/
-│   ├── .gitkeep
 │   ├── questions.txt    # Exact 15 evaluation questions
 │   └── expected.md      # Rubric and expected answer points for Q1-Q15
 ├── tests/
@@ -99,10 +98,8 @@ gutbasket-part-b/
 │   ├── test_safety.py
 │   └── test_ui.py
 ├── ui/
-│   ├── .gitkeep
 │   └── streamlit_app.py # Daily Brew coffee-themed Streamlit UI
 ├── ai-logs/
-│   ├── .gitkeep
 │   ├── README.md
 │   └── antigravity_session_transcript.jsonl  # Actual exported AI session transcript
 ├── baseline.py          # Part 1 baseline CLI & call_llm()

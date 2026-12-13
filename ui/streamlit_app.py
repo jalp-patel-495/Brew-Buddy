@@ -371,7 +371,6 @@ font-weight: 600 !important;
 color: #FFF7ED !important;
 }
 .st-key-clear_all_ask_btn button,
-.st-key-sidebar_settings_btn button,
 .st-key-confirm_clear_all_btn button,
 .st-key-cancel_clear_all_btn button {
 background-color: #492719 !important;
@@ -389,11 +388,9 @@ opacity: 1 !important;
 transition: background-color 0.16s ease, border-color 0.16s ease !important;
 }
 .st-key-clear_all_ask_btn button p,
-.st-key-sidebar_settings_btn button p,
 .st-key-confirm_clear_all_btn button p,
 .st-key-cancel_clear_all_btn button p,
 .st-key-clear_all_ask_btn button span,
-.st-key-sidebar_settings_btn button span,
 .st-key-confirm_clear_all_btn button span,
 .st-key-cancel_clear_all_btn button span {
 color: #FFF7ED !important;
@@ -403,7 +400,6 @@ font-weight: 600 !important;
 margin: 0 !important;
 }
 .st-key-clear_all_ask_btn button:hover,
-.st-key-sidebar_settings_btn button:hover,
 .st-key-confirm_clear_all_btn button:hover,
 .st-key-cancel_clear_all_btn button:hover {
 background-color: #5C3220 !important;
@@ -1273,7 +1269,6 @@ def _init_session_state() -> None:
         "session_api_key": "",
         "applied_provider": "gemini",
         "applied_api_key": "",
-        "connection_status": None,
         "is_processing": False,
         "editing_msg_id": None,
         "failed_question": None,

@@ -2,11 +2,8 @@
 
 from __future__ import annotations
 
-import sqlite3
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-
-import pytest
 
 from app.history import ChatHistoryStore, derive_conversation_title
 
