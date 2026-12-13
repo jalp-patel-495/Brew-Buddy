@@ -58,10 +58,11 @@ def test_ui_welcome_screen_and_sidebar_without_api_key(
     assert sidebar_labels == ["+ New Chat"]
 
     main_labels = [btn.label for btn in at.button]
+    assert "⚙ Settings" not in main_labels
     assert "☕  How do I make cold brew at home?" in main_labels
     assert "🫘  How should I store coffee beans?" in main_labels
     assert "⚡  How much caffeine is in cold brew?" in main_labels
-    assert "📦  My order hasn't arrived." in main_labels
+    assert "📦  Help me with my coffee order." in main_labels
 
 
 def test_ui_new_chat_multiple_conversations_persistence_and_search(
@@ -225,6 +226,48 @@ def test_ui_handles_errors_without_orphaned_bubbles_and_no_raw_html(
     at.chat_input(key="chat_question_input").set_value("Caffeine?").run()
     assert len(at.error) == 1
     assert "contacting the AI provider" in at.error[0].value
+    assert at.session_state["failed_question"] == "Caffeine?"
+
+    # Retry failed message once provider recovers
+    monkeypatch.setattr(
+        optimized,
+        "call_llm",
+        lambda q, **kw: {
+            "question": q,
+            "answer": (
+                "### Caffeine Guide\n\n> Quick tip\n\n"
+                "```python\nratio = '1:8'\n```\n\n- **200 ml cold brew**: `150 mg`"
+            ),
+            "input_tokens": 120,
+            "output_tokens": 35,
+            "latency": 0.18,
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "kb_entries_sent": 1,
+            "retrieved_ids": ["DB-005"],
+            "safety_flags": [],
+        },
+    )
+    at.button(key="retry_failed_btn").click().run()
+    assert not at.exception
+    assert len(at.error) == 0
+    cid = at.session_state["active_conversation_id"]
+    store = ChatHistoryStore(db_path)
+    msgs = store.get_messages(cid)
+    assert len(msgs) == 2
+    assert msgs[0]["content"] == "Caffeine?"
+    assert "### Caffeine Guide" in msgs[1]["content"]
+
+    # Edit user message & resend
+    u_msg_id = msgs[0]["id"]
+    at.button(key=f"edit_{u_msg_id}").click().run()
+    assert at.session_state["editing_msg_id"] == u_msg_id
+    at.text_area(key=f"edit_input_{u_msg_id}").set_value("Updated caffeine query?").run()
+    at.button(key=f"edit_save_{u_msg_id}").click().run()
+    assert not at.exception
+    edited_msgs = store.get_messages(cid)
+    assert len(edited_msgs) == 2
+    assert edited_msgs[0]["content"] == "Updated caffeine query?"
 
     for md in at.markdown:
         for line in md.value.splitlines():
@@ -313,3 +356,19 @@ def test_llm_sdk_api_error_and_multipart_extraction(
     with pytest.raises(LLMAPIError, match="429") as exc_info:
         generate_response("sys", "user", settings=settings)
     assert "gm-secret-1234" not in str(exc_info.value)
+
+
+def test_ui_attachment_helper() -> None:
+    from ui.streamlit_app import _extract_prompt_and_attachment
+
+    query, display = _extract_prompt_and_attachment("  How much caffeine?  ")
+    assert query == "How much caffeine?"
+    assert display == ""
+
+    fake_file = SimpleNamespace(name="order.txt", getvalue=lambda: b"Order #DB12345")
+    q_att, d_att = _extract_prompt_and_attachment(
+        SimpleNamespace(text="Track this", files=[fake_file])
+    )
+    assert "Track this" in q_att
+    assert "Order #DB12345" in q_att
+    assert "order.txt" in d_att

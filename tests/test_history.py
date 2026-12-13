@@ -129,3 +129,24 @@ def test_group_conversations_by_date_buckets(tmp_path: Path) -> None:
     assert grouped["Yesterday"][0]["id"] == "2"
     assert grouped["Previous 7 Days"][0]["id"] == "3"
     assert grouped["Older"][0]["id"] == "4"
+
+
+def test_edit_user_message_prunes_later_messages_and_updates_title(
+    tmp_path: Path,
+) -> None:
+    db_file = tmp_path / "edit_history.db"
+    store = ChatHistoryStore(db_file)
+    conv = store.create_conversation()
+    u1 = store.add_message(conv["id"], role="user", content="Initial question")
+    store.add_message(conv["id"], role="assistant", content="Initial reply")
+    store.add_message(conv["id"], role="user", content="Follow-up")
+    store.add_message(conv["id"], role="assistant", content="Follow-up reply")
+
+    updated = store.update_user_message_and_prune_after(
+        conv["id"], u1["id"], "Edited cold brew question"
+    )
+    assert updated is True
+    remaining = store.get_messages(conv["id"])
+    assert len(remaining) == 1
+    assert remaining[0]["content"] == "Edited cold brew question"
+    assert store.get_conversation(conv["id"])["title"] == "Edited cold brew question"

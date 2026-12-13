@@ -374,3 +374,52 @@ class ChatHistoryStore:
                 (feedback, message_id),
             )
         return cur.rowcount > 0
+
+    def update_user_message_and_prune_after(
+        self,
+        conversation_id: str,
+        message_id: int,
+        new_content: str,
+        display_time: str | None = None,
+    ) -> bool:
+        """Edit an existing user message and prune subsequent messages to re-branch cleanly."""
+        clean = new_content.strip()
+        if not clean:
+            raise ValueError("Message content cannot be empty.")
+
+        now = _utc_now_iso()
+        shown_time = display_time or datetime.now().strftime("%I:%M %p")
+
+        with self._connect() as conn:
+            target = conn.execute(
+                "SELECT id, role FROM messages WHERE id = ? AND conversation_id = ?",
+                (message_id, conversation_id),
+            ).fetchone()
+            if target is None or target["role"] != "user":
+                return False
+
+            first_user = conn.execute(
+                "SELECT id FROM messages WHERE conversation_id = ? AND role = 'user' ORDER BY id ASC LIMIT 1",
+                (conversation_id,),
+            ).fetchone()
+
+            conn.execute(
+                "UPDATE messages SET content = ?, display_time = ? WHERE id = ?",
+                (clean, shown_time, message_id),
+            )
+            conn.execute(
+                "DELETE FROM messages WHERE conversation_id = ? AND id > ?",
+                (conversation_id, message_id),
+            )
+
+            if first_user is not None and int(first_user["id"]) == int(message_id):
+                conn.execute(
+                    "UPDATE conversations SET title = ?, updated_at = ? WHERE id = ?",
+                    (derive_conversation_title(clean), now, conversation_id),
+                )
+            else:
+                conn.execute(
+                    "UPDATE conversations SET updated_at = ? WHERE id = ?",
+                    (now, conversation_id),
+                )
+        return True
